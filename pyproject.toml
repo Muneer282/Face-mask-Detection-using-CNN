@@ -1,0 +1,10 @@
+[project]
+name = "face-mask-detection"
+version = "0.1.0"
+description = "CNN-based face mask detection using TensorFlow/Keras"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pillow>=12.2.0",
+    "tensorflow>=2.21.0",
+]
